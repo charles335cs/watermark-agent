@@ -1,0 +1,5 @@
+{
+  "name": "Smart Blend Watermark",
+  "description": "An intelligent watermarking tool that uses Gemini to artistically blend copyright text into images based on their content (e.g., graffiti on walls, clouds in the sky).",
+  "requestFramePermissions": []
+}
